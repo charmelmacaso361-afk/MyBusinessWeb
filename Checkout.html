@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+     <title> Charm Sweet Cups Mini Dessert</title>
+     <link rel="stylesheet" href="external.css">
+
+    </head>
+
+<body>
+        <header>
+
+        <img src="logo.png" alt="Sweet Cups Logo" width="200px">
+
+        <h1>CHARM SWEET CUPS</h1>
+        <p>Mini Dessert Shop</p>
+
+     <nav>
+        <a href="home.html">Home</a> |
+        <a href="cart.html">Add to Cart</a> |
+        <a href="checkout.html">Checkout</a> |
+        <a href="contact.html">Contact Us</a> |
+     </nav>
+   
+        </header>
+
+      <main>
+        <h2>Checkout Page</h2>
+
+<form onsubmit="alert('thankyou for ordering from Charm Sweet Cups!'); return false;">
+    
+    <label>Full Name:</label>
+    <br>
+    <input type="text" placeholder="Enter your name" required>
+
+    <br><br>
+
+    <label>Delivery Address</label>
+    <br>
+    <textarea rows="4" cols="40"
+              placeholder="Enter your Address"
+              required></textarea>
+
+    <br><br>
+
+    <label>Payment Method:</label>
+    <br>
+
+    <select name="payment" required>
+        <option value="">Choose payment method</option>
+        <option value="cod">Cash on Delivery</option>
+        <option value="gcash">Gcash"</option>
+    </select>
+    <br><br>
+
+    <h3>Order Total: 220</h3>
+
+    <button type="submit">PLACE ORDER</button>
+
+</form>
+
+<footer>
+    <p> 2026 Charm Sweet Cups Mini Dessert</p>
+</footer>
+
+</body>
+</html>
